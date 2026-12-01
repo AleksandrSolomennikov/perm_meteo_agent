@@ -1,0 +1,19 @@
+# Données / ingestion (notebook)
+pandas
+numpy
+pyarrow
+openmeteo-requests
+requests-cache
+retry-requests
+scikit-learn
+# Serveur MCP
+mcp
+duckdb
+# Agent
+langgraph
+langchain-core
+langchain-openai
+langchain-mcp-adapters
+# Visualisation et interface
+plotly
+streamlit
